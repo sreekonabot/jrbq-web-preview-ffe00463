@@ -1,9 +1,9 @@
 {
- "build": "303a1fd2b0",
+ "build": "217db973c0",
  "files": [
   "./",
-  "assets/index-7YrwRn9i.js",
   "assets/index-C3CCaRXU.css",
+  "assets/index-DmuM9Uno.js",
   "data/questions-10.json",
   "data/questions-20.json",
   "data/questions-30.json",
