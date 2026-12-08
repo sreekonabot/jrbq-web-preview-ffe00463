@@ -1,0 +1,24 @@
+{
+ "build": "303a1fd2b0",
+ "files": [
+  "./",
+  "assets/index-7YrwRn9i.js",
+  "assets/index-C3CCaRXU.css",
+  "data/questions-10.json",
+  "data/questions-20.json",
+  "data/questions-30.json",
+  "fonts/Figtree.ttf",
+  "fonts/Fraunces.ttf",
+  "fonts/GeistMono.ttf",
+  "fonts/OFL-figtree.txt",
+  "fonts/OFL-fraunces.txt",
+  "fonts/OFL-geistmono.txt",
+  "icons/icon-144.png",
+  "icons/icon-180.png",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/icon-maskable-512.png",
+  "icons/icon.svg",
+  "manifest.webmanifest"
+ ]
+}

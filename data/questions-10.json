@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "10-1",
+    "number": 1,
+    "points": 10,
+    "question": "**What is the Bible?**",
+    "answer": "The Bible is the inspired Word of God and is His revelation to all people of himself and His plan of salvation."
+  },
+  {
+    "id": "10-2",
+    "number": 2,
+    "points": 10,
+    "question": "**How many books are there** in the Bible?",
+    "answer": "Sixty-six"
+  },
+  {
+    "id": "10-3",
+    "number": 3,
+    "points": 10,
+    "question": "**What are the two** divisions of the Bible?",
+    "answer": "Old Testament and New Testament"
+  },
+  {
+    "id": "10-4",
+    "number": 4,
+    "points": 10,
+    "question": "**What does \"testament\"** mean?",
+    "answer": "Covenant [contract or agreement]"
+  },
+  {
+    "id": "10-5",
+    "number": 5,
+    "points": 10,
+    "question": "**How many books are in the Old** Testament?",
+    "answer": "Thirty-nine"
+  },
+  {
+    "id": "10-6",
+    "number": 6,
+    "points": 10,
+    "question": "**In what language was most of the Old** Testament written?",
+    "answer": "Hebrew"
+  },
+  {
+    "id": "10-7",
+    "number": 7,
+    "points": 10,
+    "question": "**How many books are in the New** Testament?",
+    "answer": "Twenty-seven"
+  },
+  {
+    "id": "10-8",
+    "number": 8,
+    "points": 10,
+    "question": "**In what language was most of the New** Testament written?",
+    "answer": "Greek"
+  },
+  {
+    "id": "10-9",
+    "number": 9,
+    "points": 10,
+    "question": "**About how many people did** God inspire to write the Bible?",
+    "answer": "[About] forty"
+  },
+  {
+    "id": "10-10",
+    "number": 10,
+    "points": 10,
+    "question": "**Approximately** how many years did it take to write the Bible?",
+    "answer": "[Approximately] 1,600 years"
+  },
+  {
+    "id": "10-11",
+    "number": 11,
+    "points": 10,
+    "question": "**Which book of the Bible tells about the beginnings of the world?**",
+    "answer": "Genesis"
+  },
+  {
+    "id": "10-12",
+    "number": 12,
+    "points": 10,
+    "question": "**What are the four** Gospels?",
+    "answer": "Matthew, Mark, Luke, John"
+  },
+  {
+    "id": "10-13",
+    "number": 13,
+    "points": 10,
+    "question": "**What does the word \"gospel\"** mean?",
+    "answer": "Good news"
+  },
+  {
+    "id": "10-14",
+    "number": 14,
+    "points": 10,
+    "question": "**What is the theme** of the four Gospels?",
+    "answer": "The life and teaching of Jesus"
+  },
+  {
+    "id": "10-15",
+    "number": 15,
+    "points": 10,
+    "question": "**Who wrote more** books of the Bible than any other person?",
+    "answer": "Paul"
+  },
+  {
+    "id": "10-16",
+    "number": 16,
+    "points": 10,
+    "question": "**Which book of the Bible tells about the beginnings of the Church?**",
+    "answer": "Acts"
+  },
+  {
+    "id": "10-17",
+    "number": 17,
+    "points": 10,
+    "question": "**Which New** Testament book is composed almost entirely of prophecies of the future?",
+    "answer": "Revelation"
+  },
+  {
+    "id": "10-18",
+    "number": 18,
+    "points": 10,
+    "question": "**Which of the Old** Testament books is a collection of hymns and songs?",
+    "answer": "Psalms"
+  },
+  {
+    "id": "10-19",
+    "number": 19,
+    "points": 10,
+    "question": "**Who wrote many** of the Psalms?",
+    "answer": "King David"
+  },
+  {
+    "id": "10-20",
+    "number": 20,
+    "points": 10,
+    "question": "**What is an epistle?**",
+    "answer": "A letter sent by an apostle"
+  },
+  {
+    "id": "10-21",
+    "number": 21,
+    "points": 10,
+    "question": "**What is the longest book** of the Bible?",
+    "answer": "Psalms"
+  },
+  {
+    "id": "10-22",
+    "number": 22,
+    "points": 10,
+    "question": "**What is the shortest** chapter in the Bible?",
+    "answer": "Psalm 117"
+  },
+  {
+    "id": "10-23",
+    "number": 23,
+    "points": 10,
+    "question": "**What is the longest chapter** in the Bible?",
+    "answer": "Psalm 119"
+  },
+  {
+    "id": "10-24",
+    "number": 24,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **Where** did the universe come from?",
+    "answer": "Genesis 1:1 In the beginning God created the heavens and the earth."
+  },
+  {
+    "id": "10-25",
+    "number": 25,
+    "points": 10,
+    "question": "**Who were the first man** and first woman?",
+    "answer": "Adam and Eve (Genesis 3:20)"
+  },
+  {
+    "id": "10-26",
+    "number": 26,
+    "points": 10,
+    "question": "**How are** people different from animals?",
+    "answer": "God created people in His own image. (Genesis 1:27)"
+  },
+  {
+    "id": "10-27",
+    "number": 27,
+    "points": 10,
+    "question": "**Who were the first two** brothers?",
+    "answer": "Cain and Abel (Genesis 4:1-2)"
+  },
+  {
+    "id": "10-28",
+    "number": 28,
+    "points": 10,
+    "question": "**Who was the first murderer?**",
+    "answer": "Cain (Genesis 4:8)"
+  },
+  {
+    "id": "10-29",
+    "number": 29,
+    "points": 10,
+    "question": "**How did sin** enter the world?",
+    "answer": "Through the disobedience of Adam and Eve (Genesis 3:1-19; Romans 5:14)"
+  },
+  {
+    "id": "10-30",
+    "number": 30,
+    "points": 10,
+    "question": "**The** account of man's first sin mentioned what two trees?",
+    "answer": "The tree of the knowledge of good and evil; the tree of life (Genesis 2:17; 3:24)"
+  },
+  {
+    "id": "10-31",
+    "number": 31,
+    "points": 10,
+    "question": "**What man walked** with God until God took him to heaven without dying?",
+    "answer": "Enoch (Genesis 5:23-24)"
+  },
+  {
+    "id": "10-32",
+    "number": 32,
+    "points": 10,
+    "question": "**Who lived** longer than any other person, and how long did he live?",
+    "answer": "Methuselah—969 years (Genesis 5:27)"
+  },
+  {
+    "id": "10-33",
+    "number": 33,
+    "points": 10,
+    "question": "**Why did God send** a flood upon the earth?",
+    "answer": "Because people were so wicked and they thought about evil all the time (Genesis 6:5)"
+  },
+  {
+    "id": "10-34",
+    "number": 34,
+    "points": 10,
+    "question": "**Whom did God spare** from the Great Flood?",
+    "answer": "Noah and his family (Genesis 7:7)"
+  },
+  {
+    "id": "10-35",
+    "number": 35,
+    "points": 10,
+    "question": "**Who were the three** sons of Noah?",
+    "answer": "Shem, Ham, Japheth (Genesis 7:13)"
+  },
+  {
+    "id": "10-36",
+    "number": 36,
+    "points": 10,
+    "question": "**When the Flood** came, how long did it rain?",
+    "answer": "Forty days and nights (Genesis 7:12)"
+  },
+  {
+    "id": "10-37",
+    "number": 37,
+    "points": 10,
+    "question": "**What was the meaning of the first** rainbow?",
+    "answer": "It was God's promise that the world would never again be destroyed by a flood. (Genesis 9:14-15)"
+  },
+  {
+    "id": "10-38",
+    "number": 38,
+    "points": 10,
+    "question": "**After the** Flood, how did the people rebel against God?",
+    "answer": "By building a tower that reached into the sky to make themselves famous (Genesis 11:4)"
+  },
+  {
+    "id": "10-39",
+    "number": 39,
+    "points": 10,
+    "question": "**How did God judge** the people who built the tower of Babel?",
+    "answer": "God confused the people with different languages so they couldn't understand one another. (Genesis 11:7)"
+  },
+  {
+    "id": "10-40",
+    "number": 40,
+    "points": 10,
+    "question": "**How did God test** Abraham's faith when He asked him to leave his home?",
+    "answer": "By asking Abraham to follow Him without telling him where He would lead him (Genesis 12:1-6; Hebrews 11:8)"
+  },
+  {
+    "id": "10-41",
+    "number": 41,
+    "points": 10,
+    "question": "**Who was Abraham's nephew?**",
+    "answer": "Lot (Genesis 12:4-5)"
+  },
+  {
+    "id": "10-42",
+    "number": 42,
+    "points": 10,
+    "question": "**What was the original** name of the country God promised to Abraham?",
+    "answer": "Canaan (Genesis 12:5)"
+  },
+  {
+    "id": "10-43",
+    "number": 43,
+    "points": 10,
+    "question": "**Who was Abraham's wife?**",
+    "answer": "Sarah (Genesis 17:15)"
+  },
+  {
+    "id": "10-44",
+    "number": 44,
+    "points": 10,
+    "question": "**To what country** did Abraham go in time of famine?",
+    "answer": "Egypt (Genesis 12:10)"
+  },
+  {
+    "id": "10-45",
+    "number": 45,
+    "points": 10,
+    "question": "**Why was it** wrong for Lot to live in Sodom?",
+    "answer": "Because the people of Sodom were very wicked and constantly sinned against the Lord (Genesis 13:12-13; 14:12)"
+  },
+  {
+    "id": "10-46",
+    "number": 46,
+    "points": 10,
+    "question": "**Who was Melchizedek?**",
+    "answer": "Priest of God and King of Salem (Genesis 14:18)"
+  },
+  {
+    "id": "10-47",
+    "number": 47,
+    "points": 10,
+    "question": "**What was the name of the son born to Abraham and Hagar?**",
+    "answer": "Ishmael (Genesis 16:15-16)"
+  },
+  {
+    "id": "10-48",
+    "number": 48,
+    "points": 10,
+    "question": "**What two cities** did God destroy with fire because of their great wickedness?",
+    "answer": "Sodom and Gomorrah (Genesis 19:24-25)"
+  },
+  {
+    "id": "10-49",
+    "number": 49,
+    "points": 10,
+    "question": "**What was the name of the son born to Abraham and Sarah?**",
+    "answer": "Isaac (Genesis 21:1-3)"
+  },
+  {
+    "id": "10-50",
+    "number": 50,
+    "points": 10,
+    "question": "**How old were** Abraham and Sarah when Isaac was born?",
+    "answer": "Abraham was one hundred and Sarah was ninety years old. (Genesis 17:17; 21:1-5)"
+  },
+  {
+    "id": "10-51",
+    "number": 51,
+    "points": 10,
+    "question": "**Who was Isaac's wife?**",
+    "answer": "Rebekah (Genesis 24:67)"
+  },
+  {
+    "id": "10-52",
+    "number": 52,
+    "points": 10,
+    "question": "**Who were the twin** sons of Isaac and Rebekah?",
+    "answer": "Esau and Jacob (Genesis 25:20-26)"
+  },
+  {
+    "id": "10-53",
+    "number": 53,
+    "points": 10,
+    "question": "**What did Esau** sell to Jacob?",
+    "answer": "His birthright [his rights as the firstborn son] (Genesis 25:29-34)"
+  },
+  {
+    "id": "10-54",
+    "number": 54,
+    "points": 10,
+    "question": "**How did Jacob obtain** the blessing of the firstborn son instead of Esau?",
+    "answer": "By making his father, Isaac, think he was Esau (Genesis 27:1-29)"
+  },
+  {
+    "id": "10-55",
+    "number": 55,
+    "points": 10,
+    "question": "**Where did Jacob have** a dream of a stairway reaching to heaven?",
+    "answer": "Bethel (Genesis 28:10-19)"
+  },
+  {
+    "id": "10-56",
+    "number": 56,
+    "points": 10,
+    "question": "**Who was the mother** of Joseph and Benjamin?",
+    "answer": "Rachel (Genesis 30:22-24; 35:16-18)"
+  },
+  {
+    "id": "10-57",
+    "number": 57,
+    "points": 10,
+    "question": "**What new** name did God give to Jacob after he wrestled with God?",
+    "answer": "Israel (Genesis 32:24-28)"
+  },
+  {
+    "id": "10-58",
+    "number": 58,
+    "points": 10,
+    "question": "**What special** meaning did Joseph's dreams have?",
+    "answer": "He would be a great ruler someday, and his family would bow down to him. (Genesis 37:5-11)"
+  },
+  {
+    "id": "10-59",
+    "number": 59,
+    "points": 10,
+    "question": "**How did Jacob show** his special love for Joseph?",
+    "answer": "By giving him a beautiful robe [coat of many colors] (Genesis 37:3, 23)"
+  },
+  {
+    "id": "10-60",
+    "number": 60,
+    "points": 10,
+    "question": "**Into** what country was Joseph sold as a slave?",
+    "answer": "Egypt (Genesis 37:36)"
+  },
+  {
+    "id": "10-61",
+    "number": 61,
+    "points": 10,
+    "question": "**Who was Joseph's** first master in Egypt?",
+    "answer": "Potiphar (Genesis 39:1)"
+  },
+  {
+    "id": "10-62",
+    "number": 62,
+    "points": 10,
+    "question": "**What happened to Joseph** when he refused to commit sin with his master's wife?",
+    "answer": "He was put into prison. (Genesis 39:20)"
+  },
+  {
+    "id": "10-63",
+    "number": 63,
+    "points": 10,
+    "question": "**Whose dreams** did Joseph interpret while in prison?",
+    "answer": "Pharaoh's baker and cupbearer (Genesis 40:1-22)"
+  },
+  {
+    "id": "10-64",
+    "number": 64,
+    "points": 10,
+    "question": "**What did Joseph** say was the meaning of the king's dream?",
+    "answer": "Seven good years would be followed by seven years of famine. (Genesis 41:25-27)"
+  },
+  {
+    "id": "10-65",
+    "number": 65,
+    "points": 10,
+    "question": "**Whom did Pharaoh** appoint to prepare for the famine?",
+    "answer": "Joseph (Genesis 41:33-46)"
+  },
+  {
+    "id": "10-66",
+    "number": 66,
+    "points": 10,
+    "question": "**What are the names** of the two sons of Joseph?",
+    "answer": "Ephraim and Manasseh (Genesis 41:50-52)"
+  },
+  {
+    "id": "10-67",
+    "number": 67,
+    "points": 10,
+    "question": "**Why did Joseph's** brothers go to Egypt?",
+    "answer": "To buy food (Genesis 42:3-5)"
+  },
+  {
+    "id": "10-68",
+    "number": 68,
+    "points": 10,
+    "question": "**Where did Jacob and** his family settle in Egypt?",
+    "answer": "Goshen (Genesis 46:33-34)"
+  },
+  {
+    "id": "10-69",
+    "number": 69,
+    "points": 10,
+    "question": "**Who was the baby** that Pharaoh's daughter found floating in the river?",
+    "answer": "Moses (Exodus 2:1-10)"
+  },
+  {
+    "id": "10-70",
+    "number": 70,
+    "points": 10,
+    "question": "**Why did Moses** flee from Egypt?",
+    "answer": "Because it was known that he had killed an Egyptian who mistreated an Israelite (Exodus 2:11-15)"
+  },
+  {
+    "id": "10-71",
+    "number": 71,
+    "points": 10,
+    "question": "**Who was Moses'** father-in-law and what was his position?",
+    "answer": "Jethro; priest of Midian (Exodus 3:1)"
+  },
+  {
+    "id": "10-72",
+    "number": 72,
+    "points": 10,
+    "question": "**Where did God** appear to Moses out of the burning bush?",
+    "answer": "Mount Sinai (Exodus 3:1-2)"
+  },
+  {
+    "id": "10-73",
+    "number": 73,
+    "points": 10,
+    "question": "**What promise** did God make to Moses at the burning bush?",
+    "answer": "That God would rescue the Israelites out of Egypt (Exodus 3:8-10)"
+  },
+  {
+    "id": "10-74",
+    "number": 74,
+    "points": 10,
+    "question": "**How did God persuade** Pharaoh to let the Israelites go?",
+    "answer": "By sending ten plagues upon the land of Egypt (Exodus 3:17-20; chapters 7 through 11)"
+  },
+  {
+    "id": "10-75",
+    "number": 75,
+    "points": 10,
+    "question": "**Whom did God give** Moses to help him in bringing the Israelites out of Egypt?",
+    "answer": "Moses' brother Aaron (Exodus 4:14)"
+  },
+  {
+    "id": "10-76",
+    "number": 76,
+    "points": 10,
+    "question": "**What was the tenth** and last plague that fell upon Egypt?",
+    "answer": "The death of the firstborn (Exodus 11:1-7)"
+  },
+  {
+    "id": "10-77",
+    "number": 77,
+    "points": 10,
+    "question": "**What feast** did God establish to remember the Israelites' deliverance from Egypt?",
+    "answer": "Passover (Exodus 12:3-11)"
+  },
+  {
+    "id": "10-78",
+    "number": 78,
+    "points": 10,
+    "question": "**By what miracle did the Israelites leave** the land of Egypt?",
+    "answer": "The parting of the sea [Red Sea] (Exodus 14:13-22)"
+  },
+  {
+    "id": "10-79",
+    "number": 79,
+    "points": 10,
+    "question": "**What happened to the Egyptians** who tried to follow the Israelites through the Red Sea?",
+    "answer": "They all drowned. (Exodus 14:23-28)"
+  },
+  {
+    "id": "10-80",
+    "number": 80,
+    "points": 10,
+    "question": "**Who was the sister** of Moses?",
+    "answer": "Miriam (Numbers 26:59)"
+  },
+  {
+    "id": "10-81",
+    "number": 81,
+    "points": 10,
+    "question": "**How did God change** the bitter water of Marah into good water?",
+    "answer": "By showing Moses a piece of wood to throw into the water (Exodus 15:23-25)"
+  },
+  {
+    "id": "10-82",
+    "number": 82,
+    "points": 10,
+    "question": "**How did God provide bread** for the Israelites in the wilderness?",
+    "answer": "By sending manna (Exodus 16:31)"
+  },
+  {
+    "id": "10-83",
+    "number": 83,
+    "points": 10,
+    "question": "**What miracle did** God perform for Moses at Rephidim?",
+    "answer": "God brought water from a rock. (Exodus 17:1-6)"
+  },
+  {
+    "id": "10-84",
+    "number": 84,
+    "points": 10,
+    "question": "**How did Aaron** and Hur help Moses gain the victory over the Amalekites?",
+    "answer": "By holding up Moses' hands (Exodus 17:8-13)"
+  },
+  {
+    "id": "10-85",
+    "number": 85,
+    "points": 10,
+    "question": "**On what** mountain did God give Moses the Ten Commandments?",
+    "answer": "Mount Sinai (Exodus 19:1 to 20:17)"
+  },
+  {
+    "id": "10-86",
+    "number": 86,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **Which** is the first of the Ten Commandments?",
+    "answer": "Exodus 20:3 \"You must not have any other god but me.\""
+  },
+  {
+    "id": "10-87",
+    "number": 87,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **Which of the Ten Commandments prohibits the** worshipping of idols?",
+    "answer": "Exodus 20:4 \"You must not make for yourself an idol of any kind.\""
+  },
+  {
+    "id": "10-88",
+    "number": 88,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **Which of the Ten Commandments prohibits cursing** and swearing?",
+    "answer": "Exodus 20:7 \"You must not misuse the name of the LORD your God.\""
+  },
+  {
+    "id": "10-89",
+    "number": 89,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **Which of the Ten Commandments sets** aside one day each week as special unto God?",
+    "answer": "Exodus 20:8 \"Remember to observe the Sabbath day by keeping it holy.\""
+  },
+  {
+    "id": "10-90",
+    "number": 90,
+    "points": 10,
+    "question": "**What did Paul** call \"the first commandment with promise\"?",
+    "answer": "\"Honor your father and mother.\" (Exodus 20:12; Ephesians 6:2-3)"
+  },
+  {
+    "id": "10-91",
+    "number": 91,
+    "points": 10,
+    "question": "**Which of the Ten Commandments protects the sacredness of human** life?",
+    "answer": "\"You must not murder.\" (Exodus 20:13)"
+  },
+  {
+    "id": "10-92",
+    "number": 92,
+    "points": 10,
+    "question": "**Which of the Ten Commandments protects the sacredness of marriage?**",
+    "answer": "\"You must not commit adultery.\" (Exodus 20:14)"
+  },
+  {
+    "id": "10-93",
+    "number": 93,
+    "points": 10,
+    "question": "**Which of the Ten Commandments protects our** right to own possessions?",
+    "answer": "\"You must not steal.\" (Exodus 20:15)"
+  },
+  {
+    "id": "10-94",
+    "number": 94,
+    "points": 10,
+    "question": "**Which of the Ten Commandments prohibits** lying?",
+    "answer": "\"You must not testify falsely against your neighbor.\" (Exodus 20:16)"
+  },
+  {
+    "id": "10-95",
+    "number": 95,
+    "points": 10,
+    "question": "**Which of the Ten Commandments forbids** wrong desires?",
+    "answer": "You must not covet anything that belongs to your neighbor. (Exodus 20:17)"
+  },
+  {
+    "id": "10-96",
+    "number": 96,
+    "points": 10,
+    "question": "**In which** book and chapter of the Bible do we find the first record of the Ten Commandments?",
+    "answer": "Exodus [chapter] 20"
+  },
+  {
+    "id": "10-97",
+    "number": 97,
+    "points": 10,
+    "question": "**What did the Israelites** build in which to worship God while they were in the wilderness?",
+    "answer": "The tabernacle (Exodus 25:8-9; 26:30)"
+  },
+  {
+    "id": "10-98",
+    "number": 98,
+    "points": 10,
+    "question": "**What sin** did Aaron and the Israelites commit at Mount Sinai?",
+    "answer": "Making and worshipping the idol of the golden calf (Exodus 32:2-6)"
+  },
+  {
+    "id": "10-99",
+    "number": 99,
+    "points": 10,
+    "question": "**From which** of the tribes of Israel were the priests chosen?",
+    "answer": "Levi (Deuteronomy 18:1-5; Hebrews 7:11-19)"
+  },
+  {
+    "id": "10-100",
+    "number": 100,
+    "points": 10,
+    "question": "**What was the main** purpose of the sacrifices and offerings made by the Israelites?",
+    "answer": "To purify them from their sins (Leviticus 5:1-6)"
+  },
+  {
+    "id": "10-101",
+    "number": 101,
+    "points": 10,
+    "question": "**What did God** use to lead the Israelites in the wilderness?",
+    "answer": "A cloud by day and a pillar of fire by night (Numbers 9:15-23)"
+  },
+  {
+    "id": "10-102",
+    "number": 102,
+    "points": 10,
+    "question": "**Why were the** twelve spies sent by Moses into Canaan?",
+    "answer": "To see what kind of land it was and what kind of people lived there (Numbers 13:16-20)"
+  },
+  {
+    "id": "10-103",
+    "number": 103,
+    "points": 10,
+    "question": "**What evidence** did the spies bring back to show that Canaan was a good land?",
+    "answer": "They brought fruit from the land. (Numbers 13:23-24)"
+  },
+  {
+    "id": "10-104",
+    "number": 104,
+    "points": 10,
+    "question": "**Which two** of the twelve spies said the Israelites could capture the land of Canaan?",
+    "answer": "Joshua and Caleb (Numbers 14:1-9)"
+  },
+  {
+    "id": "10-105",
+    "number": 105,
+    "points": 10,
+    "question": "**How many years** did the Israelites wander in the wilderness?",
+    "answer": "Forty years (Numbers 14:33-34)"
+  },
+  {
+    "id": "10-106",
+    "number": 106,
+    "points": 10,
+    "question": "**How did God prove** to the Israelites that Moses and Aaron were His chosen leaders?",
+    "answer": "He caused Aaron's staff to sprout, bud, and blossom. (Numbers 17:1-10)"
+  },
+  {
+    "id": "10-107",
+    "number": 107,
+    "points": 10,
+    "question": "**How did Moses** disobey God when the water came from the rock at Meribah?",
+    "answer": "He struck the rock instead of speaking to it. (Numbers 20:7-13)"
+  },
+  {
+    "id": "10-108",
+    "number": 108,
+    "points": 10,
+    "question": "**How did God provide healing** for the Israelites when they were bitten by the snakes?",
+    "answer": "God told Moses to make a bronze snake that the people could look at and be healed. (Numbers 21:5-9)"
+  },
+  {
+    "id": "10-109",
+    "number": 109,
+    "points": 10,
+    "question": "**Whom did God appoint** to be the leader of Israel after Moses?",
+    "answer": "Joshua (Numbers 27:18-23)"
+  },
+  {
+    "id": "10-110",
+    "number": 110,
+    "points": 10,
+    "question": "**Why was Moses** not allowed to go into the land of Canaan?",
+    "answer": "Because he failed to trust God and demonstrate God's holiness to the Israelites at Meribah (Numbers 20:1-13; Deuteronomy 32:48-52)"
+  },
+  {
+    "id": "10-111",
+    "number": 111,
+    "points": 10,
+    "question": "**From what** mountain did Moses see the Promised Land?",
+    "answer": "Nebo (Deuteronomy 34:1-4)"
+  },
+  {
+    "id": "10-112",
+    "number": 112,
+    "points": 10,
+    "question": "**How old was** Moses when he died?",
+    "answer": "120 years (Deuteronomy 34:7)"
+  },
+  {
+    "id": "10-113",
+    "number": 113,
+    "points": 10,
+    "question": "**Who were the only** two men who left Egypt and entered Canaan?",
+    "answer": "Joshua and Caleb (Numbers 26:65)"
+  },
+  {
+    "id": "10-114",
+    "number": 114,
+    "points": 10,
+    "question": "**Who protected** the spies Joshua sent to Jericho?",
+    "answer": "Rahab (Joshua 2:1-6)"
+  },
+  {
+    "id": "10-115",
+    "number": 115,
+    "points": 10,
+    "question": "**How did Rahab** mark her house so she would be protected when Jericho was captured?",
+    "answer": "By placing a scarlet rope in the window of her house (Joshua 2:18-21)"
+  },
+  {
+    "id": "10-116",
+    "number": 116,
+    "points": 10,
+    "question": "**By what miracle did the Israelites enter** the Promised Land?",
+    "answer": "God stopped the flow of the Jordan River during its flood stage. (Joshua 3:14-17)"
+  },
+  {
+    "id": "10-117",
+    "number": 117,
+    "points": 10,
+    "question": "**How many times** did the Israelites march around the walls of Jericho?",
+    "answer": "Thirteen—once each day for six days and seven times on the seventh day (Joshua 6:3-4)"
+  },
+  {
+    "id": "10-118",
+    "number": 118,
+    "points": 10,
+    "question": "**What happened at** Jericho when the Israelites shouted at Joshua's command?",
+    "answer": "The walls of Jericho collapsed. (Joshua 6:20)"
+  },
+  {
+    "id": "10-119",
+    "number": 119,
+    "points": 10,
+    "question": "**Whose sin** caused the defeat at Ai?",
+    "answer": "Achan's (Joshua 7:1-4, 11-12)"
+  },
+  {
+    "id": "10-120",
+    "number": 120,
+    "points": 10,
+    "question": "**What miracle occurred** when Joshua fought at Gibeon?",
+    "answer": "The sun and the moon stood still. (Joshua 10:12-13)"
+  },
+  {
+    "id": "10-121",
+    "number": 121,
+    "points": 10,
+    "question": "**Who defeated** the Midianites with only three hundred men?",
+    "answer": "Gideon (Judges 7:7)"
+  },
+  {
+    "id": "10-122",
+    "number": 122,
+    "points": 10,
+    "question": "**Which of the judges** was very strong?",
+    "answer": "Samson (Judges 14:5-6)"
+  },
+  {
+    "id": "10-123",
+    "number": 123,
+    "points": 10,
+    "question": "**What woman** tricked Samson into telling her the secret of his strength?",
+    "answer": "Delilah (Judges 16:4-21)"
+  },
+  {
+    "id": "10-124",
+    "number": 124,
+    "points": 10,
+    "question": "**What Gentile** girl decided to serve God because she loved her mother-in-law, Naomi?",
+    "answer": "Ruth (Ruth 1:14-19)"
+  },
+  {
+    "id": "10-125",
+    "number": 125,
+    "points": 10,
+    "question": "**What descendant** of Ruth became king of Israel?",
+    "answer": "David (Ruth 4:13-22)"
+  },
+  {
+    "id": "10-126",
+    "number": 126,
+    "points": 10,
+    "question": "**What child** heard the voice of God speak to him during the night?",
+    "answer": "Samuel (1 Samuel 3:2-10)"
+  },
+  {
+    "id": "10-127",
+    "number": 127,
+    "points": 10,
+    "question": "**Upon** what priest did God tell Samuel to pronounce judgment?",
+    "answer": "Eli (1 Samuel 3:11-14)"
+  },
+  {
+    "id": "10-128",
+    "number": 128,
+    "points": 10,
+    "question": "**As** described in Hebrews, what was the ark of the covenant?",
+    "answer": "The sacred box which contained the stone tablets of the Ten Commandments, the gold jar of manna, and Aaron's staff that had sprouted leaves (Hebrews 9:4)"
+  },
+  {
+    "id": "10-129",
+    "number": 129,
+    "points": 10,
+    "question": "**Why did the Israelites** want a king instead of a judge?",
+    "answer": "Because they wanted to be like other nations (1 Samuel 8:4-5)"
+  },
+  {
+    "id": "10-130",
+    "number": 130,
+    "points": 10,
+    "question": "**Who was the first king** of Israel?",
+    "answer": "Saul (1 Samuel 10:17-25)"
+  },
+  {
+    "id": "10-131",
+    "number": 131,
+    "points": 10,
+    "question": "**Why did God reject** Saul as king of Israel?",
+    "answer": "He rejected God's command. (1 Samuel 15:22-23)"
+  },
+  {
+    "id": "10-132",
+    "number": 132,
+    "points": 10,
+    "question": "**Whom did God choose** to replace Saul as king of Israel?",
+    "answer": "David (1 Samuel 16:1-13)"
+  },
+  {
+    "id": "10-133",
+    "number": 133,
+    "points": 10,
+    "question": "**What giant** did David kill?",
+    "answer": "Goliath (1 Samuel 17:23-25, 48-51)"
+  },
+  {
+    "id": "10-134",
+    "number": 134,
+    "points": 10,
+    "question": "**Who was the commander** of David's army?",
+    "answer": "Joab (1 Kings 1:19)"
+  },
+  {
+    "id": "10-135",
+    "number": 135,
+    "points": 10,
+    "question": "**Why did David refuse** to kill King Saul?",
+    "answer": "Because God had chosen Saul to be king (1 Samuel 24:5-7)"
+  },
+  {
+    "id": "10-136",
+    "number": 136,
+    "points": 10,
+    "question": "**How long** did David rule as king?",
+    "answer": "Forty years (2 Samuel 5:4-5)"
+  },
+  {
+    "id": "10-137",
+    "number": 137,
+    "points": 10,
+    "question": "**Which son** of Saul was David's best friend?",
+    "answer": "Jonathan (1 Samuel 18:1)"
+  },
+  {
+    "id": "10-138",
+    "number": 138,
+    "points": 10,
+    "question": "**Why did David show** kindness to Mephibosheth?",
+    "answer": "Because Mephibosheth was Jonathan's son (2 Samuel 9:1-7)"
+  },
+  {
+    "id": "10-139",
+    "number": 139,
+    "points": 10,
+    "question": "**Which of David's** sons tried to take the kingdom from him?",
+    "answer": "Absalom (2 Samuel 15:1-12)"
+  },
+  {
+    "id": "10-140",
+    "number": 140,
+    "points": 10,
+    "question": "**When did** David say life begins?",
+    "answer": "In the womb (Psalm 139:13-16)"
+  },
+  {
+    "id": "10-141",
+    "number": 141,
+    "points": 10,
+    "question": "**Whom did God tell** David to choose to be king after his death?",
+    "answer": "Solomon (1 Kings 1:32-35; 1 Chronicles 22:9)"
+  },
+  {
+    "id": "10-142",
+    "number": 142,
+    "points": 10,
+    "question": "**What did Solomon** ask God to give him when he became king?",
+    "answer": "Wisdom (1 Kings 3:5-14)"
+  },
+  {
+    "id": "10-143",
+    "number": 143,
+    "points": 10,
+    "question": "**What building** did Solomon erect for God?",
+    "answer": "The temple of the LORD (1 Kings 6:1-2)"
+  },
+  {
+    "id": "10-144",
+    "number": 144,
+    "points": 10,
+    "question": "**What queen** came from a long distance to visit Solomon?",
+    "answer": "The queen of Sheba (1 Kings 10:1)"
+  },
+  {
+    "id": "10-145",
+    "number": 145,
+    "points": 10,
+    "question": "**What happened to the kingdom** of Israel upon the death of Solomon?",
+    "answer": "It was divided into the kingdoms of Israel and Judah. (1 Kings 4:20-21; 11:28-43; 12:16-20)"
+  },
+  {
+    "id": "10-146",
+    "number": 146,
+    "points": 10,
+    "question": "**Why did Jeroboam** establish idol worship in the northern kingdom of Israel?",
+    "answer": "So the people wouldn't go to Jerusalem to offer sacrifices (1 Kings 12:26-30)"
+  },
+  {
+    "id": "10-147",
+    "number": 147,
+    "points": 10,
+    "question": "**On Mount** Carmel, why did Elijah ask God to consume the sacrifice with fire?",
+    "answer": "So that all of Israel would know that God was really God (1 Kings 18:30-39)"
+  },
+  {
+    "id": "10-148",
+    "number": 148,
+    "points": 10,
+    "question": "**Who were the evil** king and queen of Israel during the time of Elijah?",
+    "answer": "Ahab and Jezebel (1 Kings 21:4-5, 17-26)"
+  },
+  {
+    "id": "10-149",
+    "number": 149,
+    "points": 10,
+    "question": "**Whom did God take** directly to heaven in a whirlwind?",
+    "answer": "Elijah (2 Kings 2:11)"
+  },
+  {
+    "id": "10-150",
+    "number": 150,
+    "points": 10,
+    "question": "**What prophet** succeeded Elijah?",
+    "answer": "Elisha (2 Kings 2:15)"
+  },
+  {
+    "id": "10-151",
+    "number": 151,
+    "points": 10,
+    "question": "**What Syrian** officer was healed of leprosy by bathing in the Jordan River at Elisha's command?",
+    "answer": "Naaman (2 Kings 5:10-14)"
+  },
+  {
+    "id": "10-152",
+    "number": 152,
+    "points": 10,
+    "question": "**To whom did** God give a sign of the sun moving backwards to show him that he was healed?",
+    "answer": "Hezekiah (2 Kings 20:8-11)"
+  },
+  {
+    "id": "10-153",
+    "number": 153,
+    "points": 10,
+    "question": "**To what city** were many of the people of Judah taken as captives?",
+    "answer": "Babylon (2 Kings 24:10-16)"
+  },
+  {
+    "id": "10-154",
+    "number": 154,
+    "points": 10,
+    "question": "**What king** of Babylon conquered Jerusalem and the Kingdom of Judah?",
+    "answer": "Nebuchadnezzar (2 Kings 24:10-16)"
+  },
+  {
+    "id": "10-155",
+    "number": 155,
+    "points": 10,
+    "question": "**When the people returned to Jerusalem from captivity in Babylon, who oversaw the rebuilding of the temple?**",
+    "answer": "Zerubbabel (Ezra 3:8)"
+  },
+  {
+    "id": "10-156",
+    "number": 156,
+    "points": 10,
+    "question": "**When the people returned to Jerusalem from captivity in Babylon, who oversaw the rebuilding of the walls** of the city?",
+    "answer": "Nehemiah (Nehemiah 2:4-8)"
+  },
+  {
+    "id": "10-157",
+    "number": 157,
+    "points": 10,
+    "question": "**Who was the Jewish** girl who became the wife of the king of Persia?",
+    "answer": "Esther (Esther 2:16-17)"
+  },
+  {
+    "id": "10-158",
+    "number": 158,
+    "points": 10,
+    "question": "**How did Esther** save the lives of the Jewish people?",
+    "answer": "By asking her husband, king of Persia, to spare their lives (Esther 7:1-6)"
+  },
+  {
+    "id": "10-159",
+    "number": 159,
+    "points": 10,
+    "question": "**What man lost** all of his possessions and his health but remained true to God?",
+    "answer": "Job (Job 1:7-22)"
+  },
+  {
+    "id": "10-160",
+    "number": 160,
+    "points": 10,
+    "question": "**How did God reward** Job for his faithfulness?",
+    "answer": "God gave him as many children and twice as many possessions as he had had before his trial. (Job 42:10-13)"
+  },
+  {
+    "id": "10-161",
+    "number": 161,
+    "points": 10,
+    "question": "**Who was called** the weeping prophet?",
+    "answer": "Jeremiah (Jeremiah 9:1)"
+  },
+  {
+    "id": "10-162",
+    "number": 162,
+    "points": 10,
+    "question": "**Who interpreted** a famous dream for King Nebuchadnezzar?",
+    "answer": "Daniel (Daniel 2:27-29)"
+  },
+  {
+    "id": "10-163",
+    "number": 163,
+    "points": 10,
+    "question": "**Why were Shadrach,** Meshach, and Abednego thrown into a blazing furnace?",
+    "answer": "They refused to worship the gold statue set up by the king. (Daniel 3:14-23)"
+  },
+  {
+    "id": "10-164",
+    "number": 164,
+    "points": 10,
+    "question": "**What did Daniel** do when the king decreed he could no longer pray to his God?",
+    "answer": "He continued to pray just as he always did. (Daniel 6:10)"
+  },
+  {
+    "id": "10-165",
+    "number": 165,
+    "points": 10,
+    "question": "**What happened to Daniel** when he continued to pray to God instead of to the king?",
+    "answer": "He was thrown into the lions' den. (Daniel 6:4-16)"
+  },
+  {
+    "id": "10-166",
+    "number": 166,
+    "points": 10,
+    "question": "**What was the meaning of the handwriting** on the wall at Belshazzar's drunken party?",
+    "answer": "That Belshazzar's kingdom was about to be conquered (Daniel 5:25-31)"
+  },
+  {
+    "id": "10-167",
+    "number": 167,
+    "points": 10,
+    "question": "**Who was swallowed** by a great fish when he ran away from doing God's will?",
+    "answer": "Jonah (Jonah 1:17)"
+  },
+  {
+    "id": "10-168",
+    "number": 168,
+    "points": 10,
+    "question": "**What happened when** Jonah preached to the people of Nineveh?",
+    "answer": "The people repented and God forgave them. (Jonah 3:5-10)"
+  },
+  {
+    "id": "10-169",
+    "number": 169,
+    "points": 10,
+    "question": "**Where did Micah** say the Messiah would be born?",
+    "answer": "Bethlehem (Micah 5:2)"
+  },
+  {
+    "id": "10-170",
+    "number": 170,
+    "points": 10,
+    "question": "**According to the** prophet Zechariah, where will Jesus' feet stand when He returns to the earth?",
+    "answer": "The Mount of Olives (Zechariah 14:4)"
+  },
+  {
+    "id": "10-171",
+    "number": 171,
+    "points": 10,
+    "question": "**Who told** Mary she would be the mother of the Messiah?",
+    "answer": "The angel Gabriel (Luke 1:26-33)"
+  },
+  {
+    "id": "10-172",
+    "number": 172,
+    "points": 10,
+    "question": "**To whom was** the virgin Mary engaged to be married?",
+    "answer": "Joseph (Matthew 1:18)"
+  },
+  {
+    "id": "10-173",
+    "number": 173,
+    "points": 10,
+    "question": "**Who were the first persons,** other than Joseph and Mary, to hear that Jesus had been born?",
+    "answer": "Shepherds (Luke 2:8-16)"
+  },
+  {
+    "id": "10-174",
+    "number": 174,
+    "points": 10,
+    "question": "**What two groups** of men worshipped the Christ child?",
+    "answer": "Shepherds and Wise Men (Matthew 2:1-2; Luke 2:8-17)"
+  },
+  {
+    "id": "10-175",
+    "number": 175,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **When** the Wise Men came seeking Jesus, what question did they ask?",
+    "answer": "Matthew 2:2 \"Where is the newborn king of the Jews?\""
+  },
+  {
+    "id": "10-176",
+    "number": 176,
+    "points": 10,
+    "question": "**Who was king** over Judea when Jesus was born?",
+    "answer": "Herod (Matthew 2:3)"
+  },
+  {
+    "id": "10-177",
+    "number": 177,
+    "points": 10,
+    "question": "**How did the** Wise Men find Jesus?",
+    "answer": "They followed His star to where He was. (Matthew 2:2-9)"
+  },
+  {
+    "id": "10-178",
+    "number": 178,
+    "points": 10,
+    "question": "**What gifts** were given to Jesus by the Wise Men?",
+    "answer": "Gold, frankincense, myrrh (Matthew 2:11)"
+  },
+  {
+    "id": "10-179",
+    "number": 179,
+    "points": 10,
+    "question": "**Where did Jesus live** as He was growing up?",
+    "answer": "Nazareth (Matthew 2:23)"
+  },
+  {
+    "id": "10-180",
+    "number": 180,
+    "points": 10,
+    "question": "**Whom did God send** to prepare the way for Jesus?",
+    "answer": "John the Baptist (John 3:26-28)"
+  },
+  {
+    "id": "10-181",
+    "number": 181,
+    "points": 10,
+    "question": "**About how old** was Jesus when He began His public ministry?",
+    "answer": "[About] thirty years old (Luke 3:23)"
+  },
+  {
+    "id": "10-182",
+    "number": 182,
+    "points": 10,
+    "question": "**About how long** did Jesus preach and teach before His crucifixion?",
+    "answer": "[About] three and a half years"
+  },
+  {
+    "id": "10-183",
+    "number": 183,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **With** what words did John the Baptist introduce Jesus?",
+    "answer": "John 1:29 \"Look! The Lamb of God who takes away the sin of the world!\""
+  },
+  {
+    "id": "10-184",
+    "number": 184,
+    "points": 10,
+    "question": "**How did John** the Baptist describe the way Jesus would baptize?",
+    "answer": "With the Holy Spirit and with fire (Matthew 3:11)"
+  },
+  {
+    "id": "10-185",
+    "number": 185,
+    "points": 10,
+    "question": "**Which of the disciples** was a tax collector?",
+    "answer": "Matthew (Matthew 10:3)"
+  },
+  {
+    "id": "10-186",
+    "number": 186,
+    "points": 10,
+    "question": "**After Andrew** met Jesus, what did he tell his brother Simon Peter?",
+    "answer": "\"We have found the Messiah.\" (John 1:40-41)"
+  },
+  {
+    "id": "10-187",
+    "number": 187,
+    "points": 10,
+    "question": "**What was Jesus'** first miracle?",
+    "answer": "Turning water into wine at the wedding in Cana (John 2:1-11)"
+  },
+  {
+    "id": "10-188",
+    "number": 188,
+    "points": 10,
+    "question": "**What ruler** of the Jews came to Jesus by night seeking the way to eternal life?",
+    "answer": "Nicodemus (John 3:1-2)"
+  },
+  {
+    "id": "10-189",
+    "number": 189,
+    "points": 10,
+    "question": "**Where did John** the Baptist baptize Jesus?",
+    "answer": "In the Jordan River (Matthew 3:13)"
+  },
+  {
+    "id": "10-190",
+    "number": 190,
+    "points": 10,
+    "question": "**How did God show** His approval of Jesus at His baptism?",
+    "answer": "The Holy Spirit descended on Him and the Father said, \"This is my dearly loved Son, who brings me great joy.\" (Matthew 3:16-17; Luke 3:21-22)"
+  },
+  {
+    "id": "10-191",
+    "number": 191,
+    "points": 10,
+    "question": "**During** Jesus' temptation, how long did He go without eating?",
+    "answer": "Forty days and nights (Matthew 4:2; Luke 4:2)"
+  },
+  {
+    "id": "10-192",
+    "number": 192,
+    "points": 10,
+    "question": "**Who were the first four** apostles Jesus called to follow Him?",
+    "answer": "Peter, Andrew, James, John (Matthew 4:18-22)"
+  },
+  {
+    "id": "10-193",
+    "number": 193,
+    "points": 10,
+    "question": "**What do we call** the first statements of the Sermon on the Mount which all begin with the words, \"God blesses\"?",
+    "answer": "[The] Beatitudes (Matthew 5:2-11)"
+  },
+  {
+    "id": "10-194",
+    "number": 194,
+    "points": 10,
+    "question": "**How did Jesus prove** His power over nature?",
+    "answer": "By calming a storm on the Sea of Galilee (Matthew 8:23-27)"
+  },
+  {
+    "id": "10-195",
+    "number": 195,
+    "points": 10,
+    "question": "**What strange** gift did King Herod give to his stepdaughter?",
+    "answer": "The head of John the Baptist (Matthew 14:6-11)"
+  },
+  {
+    "id": "10-196",
+    "number": 196,
+    "points": 10,
+    "question": "**What revelation** of himself did Jesus give to Peter, James, and John on a high mountain?",
+    "answer": "Jesus' appearance was transformed, and he talked with Moses and Elijah. (Matthew 17:1-8)"
+  },
+  {
+    "id": "10-197",
+    "number": 197,
+    "points": 10,
+    "question": "**Why did the rich** young leader fail to follow Jesus?",
+    "answer": "He loved the things he owned more than he loved Jesus. (Matthew 19:16-22; Luke 18:18-23)"
+  },
+  {
+    "id": "10-198",
+    "number": 198,
+    "points": 10,
+    "question": "**What did Jesus prophesy would** happen to the stones of the temple?",
+    "answer": "Not one stone would be left on top of another (Mark 13:1-2)"
+  },
+  {
+    "id": "10-199",
+    "number": 199,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **What great** statement did Peter make about Jesus?",
+    "answer": "Matthew 16:16 \"You are the Messiah, the Son of the living God.\""
+  },
+  {
+    "id": "10-200",
+    "number": 200,
+    "points": 10,
+    "question": "**Which three** of the disciples were Jesus' closest friends?",
+    "answer": "Peter, James, John (Matthew 17:1)"
+  },
+  {
+    "id": "10-201",
+    "number": 201,
+    "points": 10,
+    "question": "**Who did Jesus say was like the foolish** man who built his house upon sand?",
+    "answer": "Those who hear His teachings but do not obey them (Matthew 7:26)"
+  },
+  {
+    "id": "10-202",
+    "number": 202,
+    "points": 10,
+    "question": "**Who did Jesus say was like the wise** man who built his house upon the rock?",
+    "answer": "Those who hear His teachings and follow them (Matthew 7:24)"
+  },
+  {
+    "id": "10-203",
+    "number": 203,
+    "points": 10,
+    "question": "**In Jesus'** parable, who helped the man who had been beaten and robbed?",
+    "answer": "The Good Samaritan (Luke 10:30-37)"
+  },
+  {
+    "id": "10-204",
+    "number": 204,
+    "points": 10,
+    "question": "**In the Parable** of the Sower, to what did Jesus compare the seed?",
+    "answer": "The Word of God (Mark 4:14)"
+  },
+  {
+    "id": "10-205",
+    "number": 205,
+    "points": 10,
+    "question": "**What did Jesus teach** about material possessions?",
+    "answer": "Don't be greedy. A person's life is not measured by how much they own. (Luke 12:15)"
+  },
+  {
+    "id": "10-206",
+    "number": 206,
+    "points": 10,
+    "question": "**What did Jesus do** in healing the man born blind?",
+    "answer": "He put mud on his eyes and told him to go and wash it off. (John 9:1-7)"
+  },
+  {
+    "id": "10-207",
+    "number": 207,
+    "points": 10,
+    "question": "**Which of Jesus'** parables tells us that God is willing to forgive and restore the sinner who repents?",
+    "answer": "The Parable of the Prodigal Son (Luke 15:11-32)"
+  },
+  {
+    "id": "10-208",
+    "number": 208,
+    "points": 10,
+    "question": "**How did Jesus answer** those who asked if it was right for them to pay taxes to Caesar?",
+    "answer": "Give Caesar what belongs to Caesar, and give God what belongs to God. (Matthew 22:15-22)"
+  },
+  {
+    "id": "10-209",
+    "number": 209,
+    "points": 10,
+    "question": "**How did Jesus feed** five thousand men, plus women and children?",
+    "answer": "He multiplied five loaves and two fish from a boy's lunch. (Matthew 14:13-21; Mark 6:32-44; Luke 9:10-17; John 6:1-13)"
+  },
+  {
+    "id": "10-210",
+    "number": 210,
+    "points": 10,
+    "question": "**Who climbed** a tree in order to see Jesus?",
+    "answer": "Zacchaeus (Luke 19:1-6)"
+  },
+  {
+    "id": "10-211",
+    "number": 211,
+    "points": 10,
+    "question": "**How did Jesus come** into Jerusalem at the Triumphal Entry?",
+    "answer": "Jesus came riding on the colt of a donkey. (Matthew 21:2-5; Luke 19:29-35; John 12:14-15)"
+  },
+  {
+    "id": "10-212",
+    "number": 212,
+    "points": 10,
+    "question": "**How did Jesus teach** His disciples humility at the Last Supper?",
+    "answer": "He washed the disciples' feet. (John 13:1-17)"
+  },
+  {
+    "id": "10-213",
+    "number": 213,
+    "points": 10,
+    "question": "**Where did Jesus pray** the night before His crucifixion?",
+    "answer": "Gethsemane (Matthew 26:36)"
+  },
+  {
+    "id": "10-214",
+    "number": 214,
+    "points": 10,
+    "question": "**Which apostle** betrayed Jesus?",
+    "answer": "Judas Iscariot (Matthew 26:17-25, 45-49)"
+  },
+  {
+    "id": "10-215",
+    "number": 215,
+    "points": 10,
+    "question": "**In betraying** Jesus, how did Judas show the soldiers who Jesus was?",
+    "answer": "He kissed Jesus. (Matthew 26:49)"
+  },
+  {
+    "id": "10-216",
+    "number": 216,
+    "points": 10,
+    "question": "**What did Jesus prophesy Peter** would do on the night of His betrayal?",
+    "answer": "Peter would deny knowing Jesus three times. (Matthew 26:34)"
+  },
+  {
+    "id": "10-217",
+    "number": 217,
+    "points": 10,
+    "question": "**What person** did the people ask Pilate to release instead of Jesus?",
+    "answer": "Barabbas (Matthew 27:15-21)"
+  },
+  {
+    "id": "10-218",
+    "number": 218,
+    "points": 10,
+    "question": "**What does the word \"Golgotha\"** mean?",
+    "answer": "The Place of the Skull (Matthew 27:33)"
+  },
+  {
+    "id": "10-219",
+    "number": 219,
+    "points": 10,
+    "question": "**What title** did Pilate have placed on Jesus' cross?",
+    "answer": "[Jesus of Nazareth], the King of the Jews (Matthew 27:37; Mark 15:26; John 19:19)"
+  },
+  {
+    "id": "10-220",
+    "number": 220,
+    "points": 10,
+    "question": "**How did Jesus die?**",
+    "answer": "He was crucified, or nailed to a cross. (Matthew 27:35)"
+  },
+  {
+    "id": "10-221",
+    "number": 221,
+    "points": 10,
+    "question": "**What happened in** the realm of nature when Jesus was crucified?",
+    "answer": "The sun became dark for three hours and there was an earthquake. (Matthew 27:45,51)"
+  },
+  {
+    "id": "10-222",
+    "number": 222,
+    "points": 10,
+    "question": "**What did the Roman** officer who had been in charge of Jesus' execution say about Jesus?",
+    "answer": "\"This man truly was the Son of God!\" (Mark 15:39)"
+  },
+  {
+    "id": "10-223",
+    "number": 223,
+    "points": 10,
+    "question": "**Who buried** Jesus?",
+    "answer": "Joseph of Arimathea and Nicodemus (John 19:38-39)"
+  },
+  {
+    "id": "10-224",
+    "number": 224,
+    "points": 10,
+    "question": "**Who was the first person to see** Jesus after He was resurrected?",
+    "answer": "Mary Magdalene (John 20:1-18)"
+  },
+  {
+    "id": "10-225",
+    "number": 225,
+    "points": 10,
+    "question": "**How was** the way made for the women to get inside the tomb of Jesus?",
+    "answer": "An angel had rolled away the stone. (Matthew 28:2)"
+  },
+  {
+    "id": "10-226",
+    "number": 226,
+    "points": 10,
+    "question": "**Who was the disciple** who at first doubted Jesus' resurrection?",
+    "answer": "Thomas (John 20:24-29)"
+  },
+  {
+    "id": "10-227",
+    "number": 227,
+    "points": 10,
+    "question": "**After Jesus** walked and talked with His apostles following His resurrection, what happened to Him?",
+    "answer": "He was taken up into a cloud until they could no longer see Him. (Acts 1:1-9)"
+  },
+  {
+    "id": "10-228",
+    "number": 228,
+    "points": 10,
+    "question": "**Who was chosen** to replace Judas as an apostle?",
+    "answer": "Matthias (Acts 1:23-26)"
+  },
+  {
+    "id": "10-229",
+    "number": 229,
+    "points": 10,
+    "question": "**About how many people waited** in Jerusalem for the coming of the Holy Spirit?",
+    "answer": "[About] 120 (Acts 1:12-15)"
+  },
+  {
+    "id": "10-230",
+    "number": 230,
+    "points": 10,
+    "question": "**What gift** of God was given to the Church on the Day of Pentecost?",
+    "answer": "The gift of the Holy Spirit (Acts 2:1-4)"
+  },
+  {
+    "id": "10-231",
+    "number": 231,
+    "points": 10,
+    "question": "**What Old** Testament prophet foretold the outpouring of the Holy Spirit?",
+    "answer": "Joel (Acts 2:16)"
+  },
+  {
+    "id": "10-232",
+    "number": 232,
+    "points": 10,
+    "question": "**About how many people were** saved as a result of Peter's sermon on the Day of Pentecost?",
+    "answer": "[About] three thousand (Acts 2:41)"
+  },
+  {
+    "id": "10-233",
+    "number": 233,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **What did Peter** say to the lame man at the temple gate?",
+    "answer": "Acts 3:6 \"I don't have any silver or gold for you. But I'll give you what I have. In the name of Jesus Christ the Nazarene, get up and walk!\""
+  },
+  {
+    "id": "10-234",
+    "number": 234,
+    "points": 10,
+    "question": "**What was the sin** of Ananias and Sapphira?",
+    "answer": "They lied to the Holy Spirit. (Acts 5:3)"
+  },
+  {
+    "id": "10-235",
+    "number": 235,
+    "points": 10,
+    "question": "**Why did the apostles** rejoice after being beaten for preaching the gospel?",
+    "answer": "Because they were counted worthy to suffer disgrace for the name of Jesus (Acts 5:40-42)"
+  },
+  {
+    "id": "10-236",
+    "number": 236,
+    "points": 10,
+    "question": "**Who was the first person to be** martyred for being a Christian?",
+    "answer": "Stephen (Acts 7:59)"
+  },
+  {
+    "id": "10-237",
+    "number": 237,
+    "points": 10,
+    "question": "**According to church** history, who was the only one of the twelve apostles not martyred for his faith in the risen Christ?",
+    "answer": "John"
+  },
+  {
+    "id": "10-238",
+    "number": 238,
+    "points": 10,
+    "question": "**Why did Saul** of Tarsus go to Damascus?",
+    "answer": "To arrest Christians (Acts 9:1-2)"
+  },
+  {
+    "id": "10-239",
+    "number": 239,
+    "points": 10,
+    "question": "**What happened to Saul** of Tarsus near Damascus?",
+    "answer": "Jesus appeared to him in a light from heaven, and Saul accepted Him as Lord. (Acts 9:3-9)"
+  },
+  {
+    "id": "10-240",
+    "number": 240,
+    "points": 10,
+    "question": "**Who was raised** from the dead in answer to Peter's prayer?",
+    "answer": "Tabitha [Dorcas] (Acts 9:36-41)"
+  },
+  {
+    "id": "10-241",
+    "number": 241,
+    "points": 10,
+    "question": "**Who was the Roman** officer who sent for Peter to come and preach to him?",
+    "answer": "Cornelius (Acts 10:1)"
+  },
+  {
+    "id": "10-242",
+    "number": 242,
+    "points": 10,
+    "question": "**What happened while** Peter was preaching at Cornelius's house?",
+    "answer": "The Holy Spirit fell upon all who were listening to the message. (Acts 10:44-48)"
+  },
+  {
+    "id": "10-243",
+    "number": 243,
+    "points": 10,
+    "question": "**In what city** were Jesus' followers first called \"Christians\"?",
+    "answer": "Antioch (Acts 11:26)"
+  },
+  {
+    "id": "10-244",
+    "number": 244,
+    "points": 10,
+    "question": "**How did Peter** escape from prison the night before Herod planned to kill him?",
+    "answer": "An angel opened the prison for him. (Acts 12:6-11)"
+  },
+  {
+    "id": "10-245",
+    "number": 245,
+    "points": 10,
+    "question": "**Who helped** Paul on his first missionary journey?",
+    "answer": "Barnabas (Acts 13:1-4)"
+  },
+  {
+    "id": "10-246",
+    "number": 246,
+    "points": 10,
+    "question": "**What happened to Paul** at Lystra after the people had thought he was a god?",
+    "answer": "He was stoned and left for dead, but God healed him. (Acts 14:11-20)"
+  },
+  {
+    "id": "10-247",
+    "number": 247,
+    "points": 10,
+    "question": "**How did Paul** know he was supposed to preach in Macedonia?",
+    "answer": "God showed him a vision of a man from Macedonia calling for help. (Acts 16:9-10)"
+  },
+  {
+    "id": "10-248",
+    "number": 248,
+    "points": 10,
+    "question": "**Who were Paul's** chief helpers on his second missionary journey?",
+    "answer": "Silas and Timothy (Acts 15:40; 16:1-4)"
+  },
+  {
+    "id": "10-249",
+    "number": 249,
+    "points": 10,
+    "question": "**Who wrote the** Book of Acts?",
+    "answer": "Luke (Luke 1:3; Acts 1:1)"
+  },
+  {
+    "id": "10-250",
+    "number": 250,
+    "points": 10,
+    "question": "**What was the occupation** of Luke?",
+    "answer": "Doctor (Colossians 4:14)"
+  },
+  {
+    "id": "10-251",
+    "number": 251,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **What did Paul** tell the Philippian jailer to do in order to be saved?",
+    "answer": "Acts 16:31 \"Believe in the Lord Jesus and you will be saved, along with everyone in your household.\""
+  },
+  {
+    "id": "10-252",
+    "number": 252,
+    "points": 10,
+    "question": "**Who were the tentmakers** who assisted Paul at Corinth?",
+    "answer": "Aquila and Priscilla (Acts 18:1-3)"
+  },
+  {
+    "id": "10-253",
+    "number": 253,
+    "points": 10,
+    "question": "**What did the people** of Ephesus do with their books of witchcraft to show they had turned to God?",
+    "answer": "They burned them. (Acts 19:18-19)"
+  },
+  {
+    "id": "10-254",
+    "number": 254,
+    "points": 10,
+    "question": "**In Ephesians,** what command does Paul give to the children?",
+    "answer": "Children, obey your parents. (Ephesians 6:1)"
+  },
+  {
+    "id": "10-255",
+    "number": 255,
+    "points": 10,
+    "question": "**Does** God treat all people alike?",
+    "answer": "Yes, all people are equal before God. (2 Chronicles 19:7; Romans 2:11)"
+  },
+  {
+    "id": "10-256",
+    "number": 256,
+    "points": 10,
+    "question": "**Why did God give** the Law?",
+    "answer": "To show us how sinful we are (Romans 3:20)"
+  },
+  {
+    "id": "10-257",
+    "number": 257,
+    "points": 10,
+    "question": "**QUOTATION QUESTION.** **What is** the penalty of sin?",
+    "answer": "Romans 6:23 For the wages of sin is death, but the free gift of God is eternal life through Christ Jesus our Lord."
+  },
+  {
+    "id": "10-258",
+    "number": 258,
+    "points": 10,
+    "question": "**Why did Jesus** die on the Cross?",
+    "answer": "He died for our sins. (1 Corinthians 15:3)"
+  },
+  {
+    "id": "10-259",
+    "number": 259,
+    "points": 10,
+    "question": "**Why should** we wear all of the armor of God?",
+    "answer": "So that we can resist the attacks of the devil (Ephesians 6:11-13)"
+  },
+  {
+    "id": "10-260",
+    "number": 260,
+    "points": 10,
+    "question": "**In the Christian's armor, what is the belt?**",
+    "answer": "Truth (Ephesians 6:14)"
+  },
+  {
+    "id": "10-261",
+    "number": 261,
+    "points": 10,
+    "question": "**In the Christian's armor, what is the body armor?**",
+    "answer": "God's righteousness (Ephesians 6:14)"
+  },
+  {
+    "id": "10-262",
+    "number": 262,
+    "points": 10,
+    "question": "**In the Christian's armor, what is worn** on the feet?",
+    "answer": "The peace that comes from the good news so that you will be fully prepared (Ephesians 6:15)"
+  },
+  {
+    "id": "10-263",
+    "number": 263,
+    "points": 10,
+    "question": "**In the Christian's armor, what is the shield?**",
+    "answer": "Faith (Ephesians 6:16)"
+  },
+  {
+    "id": "10-264",
+    "number": 264,
+    "points": 10,
+    "question": "**In the Christian's armor, what is the helmet?**",
+    "answer": "Salvation (Ephesians 6:17)"
+  },
+  {
+    "id": "10-265",
+    "number": 265,
+    "points": 10,
+    "question": "**What should** Christians use to protect themselves from the devil's fiery arrows?",
+    "answer": "The shield of faith (Ephesians 6:16)"
+  },
+  {
+    "id": "10-266",
+    "number": 266,
+    "points": 10,
+    "question": "**What is the Spirit's** sword?",
+    "answer": "The Word of God (Ephesians 6:17)"
+  },
+  {
+    "id": "10-267",
+    "number": 267,
+    "points": 10,
+    "question": "**When should** Christians rejoice?",
+    "answer": "Always (Philippians 4:4)"
+  },
+  {
+    "id": "10-268",
+    "number": 268,
+    "points": 10,
+    "question": "**To what young** pastor did Paul write two letters which are books of the Bible?",
+    "answer": "Timothy"
+  },
+  {
+    "id": "10-269",
+    "number": 269,
+    "points": 10,
+    "question": "**Who was the slave** Paul won to the Lord while in prison?",
+    "answer": "Onesimus (Philemon 10-13)"
+  },
+  {
+    "id": "10-270",
+    "number": 270,
+    "points": 10,
+    "question": "**Why do** we love God?",
+    "answer": "We love Him because He first loved us. (1 John 4:8-19)"
+  },
+  {
+    "id": "10-271",
+    "number": 271,
+    "points": 10,
+    "question": "**What happened to John** on the isle of Patmos?",
+    "answer": "God showed him what was going to happen in the last days. (Revelation 4:1)"
+  },
+  {
+    "id": "10-272",
+    "number": 272,
+    "points": 10,
+    "question": "**What is an apostle?**",
+    "answer": "A special messenger sent by God"
+  },
+  {
+    "id": "10-273",
+    "number": 273,
+    "points": 10,
+    "question": "**What is faith?**",
+    "answer": "Faith is belief and complete trust in God."
+  },
+  {
+    "id": "10-274",
+    "number": 274,
+    "points": 10,
+    "question": "**What is doctrine?**",
+    "answer": "Doctrine is teaching from the Bible."
+  },
+  {
+    "id": "10-275",
+    "number": 275,
+    "points": 10,
+    "question": "**What is sin?**",
+    "answer": "Sin is refusing to do God's will as revealed by His Word and His Spirit. (James 4:17; 1 John 3:4)"
+  },
+  {
+    "id": "10-276",
+    "number": 276,
+    "points": 10,
+    "question": "**What is grace?**",
+    "answer": "Grace means that God offers us His love and forgiveness as a gift and not because we have earned it or deserve it."
+  },
+  {
+    "id": "10-277",
+    "number": 277,
+    "points": 10,
+    "question": "**What is redemption?**",
+    "answer": "Redemption is the price Jesus paid for our salvation. (Ephesians 1:7; Colossians 1:13-14)"
+  },
+  {
+    "id": "10-278",
+    "number": 278,
+    "points": 10,
+    "question": "**What is death?**",
+    "answer": "Death is the separation of the body and the soul. (Matthew 10:28)"
+  },
+  {
+    "id": "10-279",
+    "number": 279,
+    "points": 10,
+    "question": "**What is a prophet?**",
+    "answer": "A prophet is a person whom God has chosen to speak for Him in a special way through the power of the Holy Spirit. (Deuteronomy 18:18; Judges 4:4; 1 Samuel 19:20; Acts 2:17)"
+  },
+  {
+    "id": "10-280",
+    "number": 280,
+    "points": 10,
+    "question": "**Who are** the angels?",
+    "answer": "Spiritual beings created by God (Colossians 1:16; Hebrews 1:14)"
+  },
+  {
+    "id": "10-281",
+    "number": 281,
+    "points": 10,
+    "question": "**What do we mean** when we say that God is immutable?",
+    "answer": "God does not change. He is always the same. (Malachi 3:6; James 1:17)"
+  },
+  {
+    "id": "10-282",
+    "number": 282,
+    "points": 10,
+    "question": "**What is a disciple?**",
+    "answer": "A disciple is a learner [follower] of Jesus."
+  },
+  {
+    "id": "10-283",
+    "number": 283,
+    "points": 10,
+    "question": "**What is prayer?**",
+    "answer": "Prayer is talking with God."
+  },
+  {
+    "id": "10-284",
+    "number": 284,
+    "points": 10,
+    "question": "**What is praise?**",
+    "answer": "Praise is expressing our love to God for all He is and all that He has done. (Psalm 30:4; 71:16)"
+  },
+  {
+    "id": "10-285",
+    "number": 285,
+    "points": 10,
+    "question": "**What is worship?**",
+    "answer": "Worship is exalting and adoring God for who He is. (Psalm 29:2)"
+  },
+  {
+    "id": "10-286",
+    "number": 286,
+    "points": 10,
+    "question": "**What does \"repentance\"** mean?",
+    "answer": "Repentance is having a change of mind, heart, and direction. (Acts 17:30; 20:21)"
+  },
+  {
+    "id": "10-287",
+    "number": 287,
+    "points": 10,
+    "question": "**What is justification?**",
+    "answer": "When we accept Jesus as our Savior, God accepts us as though we had not sinned. (Romans 5:1)"
+  },
+  {
+    "id": "10-288",
+    "number": 288,
+    "points": 10,
+    "question": "**What is sanctification?**",
+    "answer": "Sanctification is being separated from sin and set apart to serve God. (Romans 12:1-2; 1 Thessalonians 5:23; Hebrews 12:14)"
+  }
+]
