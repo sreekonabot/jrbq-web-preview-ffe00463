@@ -4,7 +4,10 @@
  * App shell and navigations: network first, cache fallback (a new deploy shows at once).
  * Hashed assets, icons, fonts, data: cache first. Study pages: cache first in a
  * separate cache that survives deploys (shared with "Save all pages for offline"). */
-const VERSION = "217db973c0";
+// Bump CACHE_EPOCH (digits) when the caching rules change; postbuild adds the content hash.
+const CACHE_EPOCH = "2";
+const VERSION = `${CACHE_EPOCH}-217db973c0`;
+const OWN_PREFIX = "jrbq-"; // every cache this app creates starts with jrbq-
 const SHELL = `jrbq-shell-${VERSION}`;
 const STUDY = "jrbq-study-v1"; // keep in sync with src/ui/pwa.ts cacheFiles()
 
@@ -24,7 +27,9 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k !== SHELL && k !== STUDY).map((k) => caches.delete(k)));
+    // Only this app's own old caches. sreekonabot.github.io also hosts the Quiz Platform web app
+    // (qpweb-*), whose offline caches must survive.
+    await Promise.all(keys.filter((k) => k.startsWith(OWN_PREFIX) && k !== SHELL && k !== STUDY).map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
 });
