@@ -1,12 +1,12 @@
 /* JrBQ web service worker. OWNER: SuiteIntellect.
- * scripts/postbuild.mjs stamps 217db973c0 with a content hash and writes
+ * scripts/postbuild.mjs stamps 98a3e36e68 with a content hash and writes
  * precache.json ({build, files}: the app shell, study pages excluded).
  * App shell and navigations: network first, cache fallback (a new deploy shows at once).
  * Hashed assets, icons, fonts, data: cache first. Study pages: cache first in a
  * separate cache that survives deploys (shared with "Save all pages for offline"). */
 // Bump CACHE_EPOCH (digits) when the caching rules change; postbuild adds the content hash.
 const CACHE_EPOCH = "2";
-const VERSION = `${CACHE_EPOCH}-217db973c0`;
+const VERSION = `${CACHE_EPOCH}-98a3e36e68`;
 const OWN_PREFIX = "jrbq-"; // every cache this app creates starts with jrbq-
 const SHELL = `jrbq-shell-${VERSION}`;
 const STUDY = "jrbq-study-v1"; // keep in sync with src/ui/pwa.ts cacheFiles()
